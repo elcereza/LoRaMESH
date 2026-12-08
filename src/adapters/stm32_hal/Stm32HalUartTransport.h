@@ -1,13 +1,13 @@
 #pragma once
-#if defined(STM32)
+#if !defined(ARDUINO) && (defined(STM32) || defined(LORAMESH_STM32_HAL_HEADER))
 
 #include "transport/ILoraTransport.h"
 
-#ifdef STM32F0xx_HAL_H
+// Configure the family header at build time, or use the Cube-generated main.h.
+#ifndef LORAMESH_STM32_HAL_HEADER
+#define LORAMESH_STM32_HAL_HEADER "main.h"
 #endif
-
-
-#include "stm32fxxx_hal.h"  // ajuste para o seu MCU (ex: stm32l4xx_hal.h)
+#include LORAMESH_STM32_HAL_HEADER
 
 typedef size_t (*RbAvailableFn)(void* ctx);
 typedef size_t (*RbReadFn)(void* ctx, uint8_t* out, size_t maxLen);

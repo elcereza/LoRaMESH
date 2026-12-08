@@ -20,6 +20,10 @@ replica a lógica desta biblioteca em uma interface mais amigável para scripts,
 
 O mesmo ecossistema também já conta com uma frente em [MicroPython](https://github.com/elcereza/LoRaMESH/tree/master/micropython), pensada para ampliar o alcance da biblioteca em ambientes embarcados mais leves sem quebrar a coerência conceitual do projeto. Assim, este repositório em C++ continua sendo o centro técnico da lógica, enquanto Python e MicroPython funcionam como derivações práticas desse mesmo núcleo.
 
+## Instalação e distribuição
+
+Consulte [o guia de distribuição multiplataforma](docs/distribution.md) para Arduino, PlatformIO, MicroPython, ESP-IDF, STM32 HAL e Linux/Raspberry Pi.
+
 ## Sumário
 
 1. [Visão geral](#1-visão-geral)

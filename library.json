@@ -40,7 +40,11 @@
       "LICENSE",
       "examples/arduino",
       "examples/espidf",
-      "examples/RadioengeESP32Blink"
+      "examples/RadioengeESP32Blink",
+      "CMakeLists.txt",
+      "cmake",
+      "idf_component.yml",
+      "docs/distribution.md"
     ]
   }
 }

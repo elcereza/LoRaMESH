@@ -1,0 +1,15 @@
+version: "1.0.3"
+description: "Portable UART SDK for Radioenge LoRaMESH modules"
+url: "https://elcereza.com"
+repository: "https://github.com/elcereza/LoRaMESH.git"
+license: "MIT"
+dependencies:
+  idf: ">=5.0"
+files:
+  exclude:
+    - "python/**"
+    - "micropython/**"
+    - "examples/**"
+    - "library.json"
+    - "library.properties"
+    - "cmake/**"

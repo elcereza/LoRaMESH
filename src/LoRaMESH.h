@@ -12,7 +12,7 @@
   #include "adapters/espidf/EspIdfUartTransport.h"
 #endif
 
-#if defined(STM32)
+#if !defined(ARDUINO) && (defined(STM32) || defined(LORAMESH_STM32_HAL_HEADER))
   #include "adapters/stm32_hal/Stm32HalUartTransport.h"
 #endif
 
