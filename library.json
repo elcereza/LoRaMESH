@@ -1,6 +1,6 @@
 {
   "name": "LoRaMESH",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "description": "C++ library to communicate with Radioenge LoRaMESH modules via UART, supporting command and transparent modes with portable transport layers.",
   "keywords": [
     "lora",
@@ -29,5 +29,18 @@
   "platforms": "*",
   "build": {
     "includeDir": "src"
+  },
+  "license": "MIT",
+  "export": {
+    "include": [
+      "src",
+      "library.json",
+      "library.properties",
+      "README.md",
+      "LICENSE",
+      "examples/arduino",
+      "examples/espidf",
+      "examples/RadioengeESP32Blink"
+    ]
   }
 }
